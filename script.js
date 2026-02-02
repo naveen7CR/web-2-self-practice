@@ -92,8 +92,65 @@ console.log("Hello, World again!")
 //     console.log(event.key)
 // })
 
-const form=document.querySelector("form")
-form.addEventListener('submit', (event)=>{
-    event.preventDefault()
-    console.log("button clicked")
-})
+// const form=document.querySelector("form")
+// form.addEventListener('submit', (event)=>{
+//     event.preventDefault()
+//     console.log("button clicked")
+// })
+
+
+// debugger
+// console.log(a)
+// // console.log(b)
+// print()
+// var a= 3453
+//  let b= 456;  //script scope
+// console.log(a)
+// console.log(b)  
+
+// function print(){
+//     let c = 40
+//     console.log("Inside fn")  
+// }
+
+// print()
+
+
+// console.log("This is the beginning of the code")
+// const timeout=setTimeout(()=>{console.log("After 2 sec")},2000)
+// clearTimeout(timeout)
+// // setTimeout(()=>{console.log("after 2 second")},2000);
+// // console.log("This is the end of code")
+
+// const interval=setInterval(() => {console.log("printing at every 2 second")}, 2000);
+// setTimeout(()=>{clearInterval(interval)},10000)
+// const interval2=setInterval(() => {console.log("printing at every 2 second")}, 2000);
+// console.log(interval2)
+
+
+let count=0;
+const interval=setInterval(()=>{
+    count+=1
+    console.log(count)
+    if(count===10){
+        clearInterval(interval)
+    }
+},1000)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
